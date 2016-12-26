@@ -1,0 +1,1 @@
+Hello - welcome to the PokerHands library - it's a starting stone for a poker back-end still in development - it's a after work project so don't expect a lot of commits - please feel free to code review and point out errors - I'm trying to do a demo project of mine on this repository.
